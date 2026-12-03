@@ -58,3 +58,10 @@ Berlin Mitte mit 3D-Gebäude Höhendaten
 Mehrdimensionelle Modelle
 
 ![enter image description here](https://github.com/jackcrusty/3D-Gelaende/blob/main/mehrdimensionale_Modelle.png?raw=true)
+
+
+# **Übung 6**
+
+3D-Diagramme
+
+![enter image description here](https://github.com/jackcrusty/3D-Gelaende/blob/main/drogen_diagramme.png?raw=true)
